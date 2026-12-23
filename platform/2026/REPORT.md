@@ -42,6 +42,6 @@
 
 期限倒挂减仓在 2025 和 2026 都改善了纯 IV 两手基线的收益与回撤，两期都增加换手。2026 年改进仅由期限结构触发，且联合组收益低于 HV 与 HV+IV，保留为风险控制候选。FOMC 阶梯退出在两期汇总均领先，2026 年单次胜负对半，日线流动性导致多次错过预定退出。当前证据支持把退出与行权风险列为主要执行约束。
 
-- [运行记录](SESSION_RUN_RECORD.json) · [QuantStudio 原生事件](platform/NATIVE_EVENTS.jsonl) · [最终输入](platform/INPUT_FINAL.txt) · [最终原始输出](platform/OUTPUT.txt)
-- [原始到期阻塞日志](platform/SECOND_RUN.log) · [完整指标](out/metrics.json) · [联合规则逐月归因](out/joint_monthly.csv) · [FOMC 逐事件](out/event_results.csv) · [行权和期货平仓](out/option_exercises.csv)
+- [运行记录](SESSION_RUN_RECORD.json) · [QuantStudio 原生事件](NATIVE_EVENTS.jsonl) · [最终输入](INPUT_FINAL.txt) · [最终原始输出](OUTPUT.txt)
+- [原始到期阻塞日志](SECOND_RUN.log) · 完整指标（`out/metrics.json`，归档参考见 [`results/reference/2026/metrics.json`](../../results/reference/2026/metrics.json)） · 联合规则逐月归因（`out/joint_monthly.csv`，本地运行产出未随仓入库） · FOMC 逐事件（`out/event_results.csv`，本地运行产出未随仓入库） · 行权和期货平仓（`out/option_exercises.csv`，本地运行产出未随仓入库）
 - [郑商所 2026 休市安排](https://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2025/12/528a2b72a3c949ae88ee93391e1d6c0f.htm) · [PTA 期权合约](https://www.czce.com.cn/cn/rootfiles/2023/10/18/1697226868438942-1697226868470152.pdf) · [郑商所行权规则](https://www.czce.com.cn/cn/content_file/flfg/zcjywgz/ywbf/2026/5/889576021a584f73abd8fdac4205188b.pdf) · [美联储事前日历](https://www.federalreserve.gov/newsevents/pressreleases/monetary20240809a.htm)

@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # PTA 期货 IV 仓位控制
 
 本项目以 PTA 为单一标的，比较同一冻结趋势策略上的固定仓位、HV、纯 IV 和 HV+IV。2025 年为探索对照，2026 年为时间外验证。平台运行、数据可用时点和成本假设可在下列文件逐项核对。
@@ -44,3 +46,14 @@ shasum -a 256 -c --quiet REPLAY-SHA256SUMS &&
 - 期货日盘开盘作为成交代理，按统一手续费情景和固定滑点压力测试。历史 IV 首发时间、发布前快照和完整修订链的核验状态见[数据与时点](DATA-ALIGNMENT.md)。本项目记录历史模拟及其边界。
 
 [限额版输入裁剪说明与原始指纹](PACKAGE.md)
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：CZCE PTA futures and PTA options market data sourced via PandaData with archived platform receipts (`platform/2025/`, `platform/2026/`).
+- **核心假设**：Options IV snapshots are aligned strictly to pre-decision availability timestamps (`DATA-ALIGNMENT.md`); margin is assumed sufficient during option exercise scenarios.
+- **关键参数**：Frozen trend signal parameters, HV/IV lookback windows, volatility targets, term-structure thresholds, and four-tier commission/slippage schedules.
+- **适用限制**：Single-commodity scope (PTA) on daily bars cannot verify synchronous intraday option-leg execution or order-book slippage around expiry.
+- **风险边界**：Futures and options carry leverage, expiry-assignment, and liquidity risks; comparative sizing metrics are strictly for quantitative research.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **熊出来没** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
